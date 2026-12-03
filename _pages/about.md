@@ -26,6 +26,6 @@ latest_posts:
 
 PhD candidate in Political Science at the University of Rochester. I previously received a BA and MA from California State University, Fullerton. 
 
-I primarily work on formal models of civil-military relations and conflict across democratic and authoritarian contexts. I also have an enduring interest in the history and philosophy of the social sciences. 
+I primarily work on formal models of civil-military relations and conflict across democratic and authoritarian contexts. I also have an enduring interest in social norms and the history & philosophy of the social sciences. 
 
 Feel free to email me at <mark style="background-color: #c8e6c9; padding: 0.1em 0.3em; border-radius: 3px;">jrath2[at]ur.rochester.edu</mark>, or view my [CV](/assets/pdf/josiahrath_CV_march2026.pdf).
